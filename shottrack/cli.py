@@ -1,7 +1,8 @@
 import sys 
 
 from .commands import (show_help, shot_created, preview_shots,
-                       set_shot_status, add_notes, view_notes_data, add_new_task, done_task_updated, delete_task_from_shot, export_report_shots)
+                       set_shot_status, add_notes, view_notes_data, add_new_task, 
+                       done_task_updated, delete_task_from_shot, export_report_shots)
 
 from .validators import is_valid_shot_status_filter
 from .storage import save_json_shot_data

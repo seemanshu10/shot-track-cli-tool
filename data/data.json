@@ -127,5 +127,11 @@
         "status": "not_started",
         "notes": [],
         "tasks": []
+    },
+    {
+        "shot_code": "SH100",
+        "status": "not_started",
+        "notes": [],
+        "tasks": []
     }
 ]
